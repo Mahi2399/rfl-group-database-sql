@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="images/banner.svg" alt="banner" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL-0b1030?style=for-the-badge&logo=mysql&logoColor=00f0ff" />
+  <img src="https://img.shields.io/badge/MS_SQL_Server-0b1030?style=for-the-badge&logo=databricks&logoColor=7b61ff" />
+  <img src="https://img.shields.io/badge/ERD-0b1030?style=for-the-badge&logo=diagramsdotnet&logoColor=ff2bd6" />
+</p>
+
 # RFL Management System: Relational Database and SQL Analysis
 
 A 20-table relational database modelling the operations of **RFL Group (Rangpur Foundry Limited)**, one of Bangladesh's largest manufacturing conglomerates. It covers products, sales, customers, employees, inventory, production, quality control, suppliers and marketing. Ten analytical SQL queries turn the data into business insights.
